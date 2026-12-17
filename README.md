@@ -35,22 +35,19 @@ R2=39 KΩ
 3.	Apply the input signal to the input terminal of op-amp & set VUT & VLT values.
 4.	Note down the readings from the output waveform.
 
-# CICUIT DIAGRAM:
+# CICUIT DIAGRAM  TABULATION:
 <img width="596" height="422" alt="image" src="https://github.com/user-attachments/assets/8a8c3132-5c84-41ea-965e-e5ebd23c1eda" />
+<img width="900" height="1600" alt="image" src="https://github.com/user-attachments/assets/a623db28-4824-4133-9def-32345a82c09d" />
+
 # MODEL GRAPH:
 <img width="548" height="416" alt="image" src="https://github.com/user-attachments/assets/f741280b-b7e5-4dfb-8fb2-5f4c28cfb968" />
 
 
 # PRACTICAL GRPAH:
-PASTE UR GRAPH HERE
+<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/c4ce823f-2f4d-4166-be82-751942989dac" />
 
 
-# TABULATION:
 
-| Signal Type          | Amplitude (V) | Time Period (ms) | Frequency (Hz) |
-|----------------------|--------------|------------------|----------------|
-| Sine Wave Input      |              |                  |                |
-| Square Wave Output   |              |                  |                |
 
   # RESULT:
 Thus a Schmitt trigger is designed and tested using op-amp IC 741.
